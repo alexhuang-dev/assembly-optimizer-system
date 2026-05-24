@@ -1,5 +1,6 @@
 # Assembly Process Parameter Optimizer
 
+[![Tests](https://github.com/alexhuang-dev/assembly-optimizer-system/actions/workflows/tests.yml/badge.svg)](https://github.com/alexhuang-dev/assembly-optimizer-system/actions/workflows/tests.yml)
 ![Version](https://img.shields.io/badge/version-v1.0.0-2563eb)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab)
 [![License](https://img.shields.io/badge/license-Apache--2.0-orange)](LICENSE)
@@ -213,7 +214,7 @@ data/                  local runtime data, ignored except .gitkeep
 - The project does not connect directly to PLC, MES, ERP, SCADA, or machine controllers.
 - Dispatch artifacts are JSON instruction packages, not real actuator commands.
 - Live LLM specialists require a user-provided OpenAI-compatible endpoint and key.
-- GitHub Actions is not enabled in this repository until the publishing token receives `workflow` scope.
+- The included GitHub Actions workflow validates pushes and pull requests on `main` once Actions is enabled for the repository.
 
 ## Testing
 
